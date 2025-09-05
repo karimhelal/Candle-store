@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FRAIS - Handcrafted Organic Soaps & Candles</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="header">
+      <nav class="navbar">
+        <div class="nav-left">
+          <div class="nav-links">
+            <a href="#shop">SHOP</a>
+            <a href="#about">ABOUT</a>
+            <a href="#blog">BLOG</a>
+            <a href="#bundles">BUNDLES</a>
+            <a href="#contact">CONTACT</a>
+          </div>
+        </div>
+
+        <div class="logo">
+          <span>FRAIS</span>
+        </div>
+
+        <div class="nav-right">
+          <div class="search-container">
+            <input
+              type="text"
+              placeholder="SEARCH ..."
+              class="search-input"
+              id="searchInput"
+            />
+            <i class="fas fa-search search-icon" id="searchIcon"></i>
+          </div>
+          <button class="login-btn" id="loginBtn">
+            <i class="fas fa-user"></i>
+            <span>Log In</span>
+          </button>
+          <button class="cart-btn" id="cartBtn">
+            <i class="fas fa-shopping-bag"></i>
+            <span class="cart-count" id="cartCount">0</span>
+          </button>
+        </div>
+
+        <!-- Mobile Menu Toggle -->
+        <button class="mobile-toggle" id="mobileToggle">
+          <i class="fas fa-bars"></i>
+        </button>
+      </nav>
+    </header>
+
+    <!-- Social Media Sidebar -->
+    <div class="social-sidebar">
+      <a href="#" class="social-link facebook-link">
+        <i class="fab fa-facebook-f"></i>
+      </a>
+      <a href="#" class="social-link instagram-link">
+        <i class="fab fa-instagram"></i>
+      </a>
+      <a href="#" class="social-link pinterest-link">
+        <i class="fab fa-pinterest-p"></i>
+      </a>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+      <div class="hero-image">
+        <img
+          src="images/main.avif"
+          alt="Handcrafted organic soaps and natural ingredients"
+        />
+      </div>
+      <div class="hero-content">
+        <p class="hero-subtitle">HANDCRAFTED ORGANIC SOAPS & CANDLES</p>
+        <h1 class="hero-title">JUST LIKE NATURE<br />INTENDED</h1>
+        <button class="cta-button" id="shopNowBtn">Shop Now</button>
+      </div>
+    </section>
+
+    <!-- Shop Favorites Section -->
+    <section class="favorites-section" id="shop">
+      <h2 class="section-title">SHOP OUR FAVORITES</h2>
+
+      <!-- Nature's Essence Candles -->
+      <div class="product-showcase candles-showcase">
+        <div class="product-info">
+          <h3>NATURE'S ESSENCE<br />SCENTED CANDLES</h3>
+          <p>
+            Immerse yourself in the pure essence of nature with our handcrafted
+            scented candles. Each candle is carefully made using organic soy wax
+            and essential oils, creating a perfect ambiance for your home while
+            maintaining our commitment to natural, eco-friendly ingredients.
+          </p>
+          <button class="product-button" data-product="candles">
+            Shop Candles
+          </button>
+        </div>
+        <div class="product-image">
+          <img
+            src="images/nat.avif"
+            alt="Natural scented candles in wooden holder"
+          />
+        </div>
+      </div>
+
+      <!-- Probiotic Cleansing Bars -->
+      <div class="product-showcase soap-showcase reverse">
+        <div class="product-image">
+          <div class="image-overlay"></div>
+          <img
+            src="images/tt.avif"
+            alt="Various handcrafted organic soap bars"
+          />
+        </div>
+        <div class="product-info">
+          <h3>PROBIOTIC<br />CLEANSING BARS</h3>
+          <p>
+            Experience the gentle power of our probiotic cleansing bars,
+            specially formulated with natural ingredients that nourish and
+            protect your skin. Each bar is handcrafted using traditional
+            methods, ensuring the highest quality while maintaining the
+            beneficial properties of organic ingredients.
+          </p>
+          <button class="product-button" data-product="soap">Shop Soap</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Most Popular Section -->
+    <section class="popular-section" id="popular">
+      <h2 class="section-title">MOST POPULAR</h2>
+      <div class="products-container">
+        <button
+          class="carousel-btn prev-btn"
+          id="prevBtn"
+          aria-label="Previous products"
+        >
+          <i class="fas fa-chevron-left"></i>
+        </button>
+
+        <div class="products-wrapper">
+          <div class="products-grid" id="productsGrid">
+            <div class="product-card" data-product="pearl-powder">
+              <div class="product-image">
+                <img
+                  src="images/c837a6_33e611f654b84ee38aa5ae8de03bc995~mv2.avif"
+                  alt="Pearl Powder soap bars"
+                />
+              </div>
+              <div class="product-details">
+                <h4>Pearl Powder</h4>
+                <p class="price">$85.00</p>
+                <button
+                  class="add-to-cart"
+                  data-price="85.00"
+                  data-name="Pearl Powder"
+                >
+                  Add to Cart
+                </button>
+              </div>
+            </div>
+
+            <div class="product-card" data-product="green-clay">
+              <div class="product-image">
+                <img
+                  src="images/c837a6_3ba4afb0b9fa46218c52389d9554b5dc~mv2.avif"
+                  alt="Green Clay soap with natural ingredients"
+                />
+              </div>
+              <div class="product-details">
+                <h4>Green Clay</h4>
+                <p class="price">$85.00</p>
+                <button
+                  class="add-to-cart"
+                  data-price="85.00"
+                  data-name="Green Clay"
+                >
+                  Add to Cart
+                </button>
+              </div>
+            </div>
+
+            <div class="product-card" data-product="lavender">
+              <div class="sale-badge">SALE</div>
+              <div class="product-image">
+                <img
+                  src="images/c837a6_4fd93169147b4bb8acf283aa5b2af5ff~mv2.avif"
+                  alt="Lavender scented candle"
+                />
+              </div>
+              <div class="product-details">
+                <h4>Lavender</h4>
+                <p class="price">
+                  <span class="original-price">$85.00</span>
+                  <span class="sale-price">$80.75</span>
+                </p>
+                <button
+                  class="add-to-cart"
+                  data-price="80.75"
+                  data-name="Lavender"
+                >
+                  Add to Cart
+                </button>
+              </div>
+            </div>
+
+            <div class="product-card" data-product="three-rose">
+              <div class="sale-badge">SALE</div>
+              <div class="product-image">
+                <img
+                  src="images/c837a6_71cb6826e409476a8bf5fc808e5025a5~mv2.avif"
+                  alt="Three Rose candle collection"
+                />
+              </div>
+              <div class="product-details">
+                <h4>Three Rose</h4>
+                <p class="price">
+                  <span class="original-price">$20.00</span>
+                  <span class="sale-price">$19.00</span>
+                </p>
+                <button
+                  class="add-to-cart"
+                  data-price="19.00"
+                  data-name="Three Rose"
+                >
+                  Add to Cart
+                </button>
+              </div>
+            </div>
+
+            <div class="product-card" data-product="aromatic-blend">
+              <div class="sale-badge">SALE</div>
+              <div class="product-image">
+                <img
+                  src="images/c837a6_8422fe9a006245fe8d5162b528a6f087~mv2.avif"
+                  alt="Aromatic blend candle"
+                />
+              </div>
+              <div class="product-details">
+                <h4>Aromatic Blend</h4>
+                <p class="price">
+                  <span class="original-price">$10.00</span>
+                  <span class="sale-price">$9.50</span>
+                </p>
+                <button
+                  class="add-to-cart"
+                  data-price="9.50"
+                  data-name="Aromatic Blend"
+                >
+                  Add to Cart
+                </button>
+              </div>
+            </div>
+
+            <!-- Additional Products -->
+            <div class="product-card" data-product="vanilla-dreams">
+              <div class="product-image">
+                <img
+                  src="images/c837a6_33e611f654b84ee38aa5ae8de03bc995~mv2.avif"
+                  alt="Vanilla Dreams candle"
+                />
+              </div>
+              <div class="product-details">
+                <h4>Vanilla Dreams</h4>
+                <p class="price">$75.00</p>
+                <button
+                  class="add-to-cart"
+                  data-price="75.00"
+                  data-name="Vanilla Dreams"
+                >
+                  Add to Cart
+                </button>
+              </div>
+            </div>
+
+            <div class="product-card" data-product="citrus-burst">
+              <div class="sale-badge">SALE</div>
+              <div class="product-image">
+                <img
+                  src="images/c837a6_3ba4afb0b9fa46218c52389d9554b5dc~mv2.avif"
+                  alt="Citrus Burst soap"
+                />
+              </div>
+              <div class="product-details">
+                <h4>Citrus Burst</h4>
+                <p class="price">
+                  <span class="original-price">$65.00</span>
+                  <span class="sale-price">$58.50</span>
+                </p>
+                <button
+                  class="add-to-cart"
+                  data-price="58.50"
+                  data-name="Citrus Burst"
+                >
+                  Add to Cart
+                </button>
+              </div>
+            </div>
+
+            <div class="product-card" data-product="honey-oat">
+              <div class="product-image">
+                <img
+                  src="images/c837a6_4fd93169147b4bb8acf283aa5b2af5ff~mv2.avif"
+                  alt="Honey Oat soap"
+                />
+              </div>
+              <div class="product-details">
+                <h4>Honey Oat</h4>
+                <p class="price">$68.00</p>
+                <button
+                  class="add-to-cart"
+                  data-price="68.00"
+                  data-name="Honey Oat"
+                >
+                  Add to Cart
+                </button>
+              </div>
+            </div>
+
+            <div class="product-card" data-product="eucalyptus-mint">
+              <div class="sale-badge">SALE</div>
+              <div class="product-image">
+                <img
+                  src="images/c837a6_71cb6826e409476a8bf5fc808e5025a5~mv2.avif"
+                  alt="Eucalyptus Mint candle"
+                />
+              </div>
+              <div class="product-details">
+                <h4>Eucalyptus Mint</h4>
+                <p class="price">
+                  <span class="original-price">$72.00</span>
+                  <span class="sale-price">$64.80</span>
+                </p>
+                <button
+                  class="add-to-cart"
+                  data-price="64.80"
+                  data-name="Eucalyptus Mint"
+                >
+                  Add to Cart
+                </button>
+              </div>
+            </div>
+
+            <div class="product-card" data-product="chamomile-calm">
+              <div class="product-image">
+                <img
+                  src="images/c837a6_8422fe9a006245fe8d5162b528a6f087~mv2.avif"
+                  alt="Chamomile Calm candle"
+                />
+              </div>
+              <div class="product-details">
+                <h4>Chamomile Calm</h4>
+                <p class="price">$78.00</p>
+                <button
+                  class="add-to-cart"
+                  data-price="78.00"
+                  data-name="Chamomile Calm"
+                >
+                  Add to Cart
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <button
+          class="carousel-btn next-btn"
+          id="nextBtn"
+          aria-label="Next products"
+        >
+          <i class="fas fa-chevron-right"></i>
+        </button>
+      </div>
+    </section>
+
+    <!-- Naturally Simple Section -->
+    <section class="naturally-simple-section" id="about">
+      <div class="naturally-simple-content">
+        <h2 class="section-title">NATURALLY SIMPLE</h2>
+        <p class="naturally-simple-text">
+          I'm a paragraph. Click here to add your own text and edit me. It's
+          easy.<br />
+          Just click "Edit Text" or double click me to add your own content
+          and<br />
+          make changes to the font. I'm a great place for you to tell a story
+          and<br />
+          let your users know a little more about you.
+        </p>
+        <button class="our-story-button" id="ourStoryBtn">Our Story</button>
+      </div>
+      <div class="naturally-simple-image">
+        <div class="image-grid">
+          <div class="grid-image left-image">
+            <img src="images/nat.avif" alt="Natural organic materials" />
+          </div>
+          <div class="grid-image center-image">
+            <img src="images/tt.avif" alt="Person holding candle" />
+          </div>
+          <div class="grid-image right-image">
+            <img src="images/main.avif" alt="Natural textures and patterns" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section class="blog-section" id="blog">
+      <h2 class="section-title">THE FRAIS BLOG</h2>
+      <div class="blog-container">
+        <div class="blog-post">
+          <div class="blog-image">
+            <img src="images/reuse.avif" alt="Re-using candles blog post" />
+          </div>
+          <div class="blog-content">
+            <h3>Re-Using Candles</h3>
+            <p>
+              Create a blog post subtitle that summarizes your post in a few
+              short, punchy sentences and entices your audience to continue
+              reading....
+            </p>
+            <a href="#" class="read-more">Read More</a>
+          </div>
+        </div>
+
+        <div class="blog-post">
+          <div class="blog-image">
+            <img
+              src="images/ho.avif"
+              alt="How to pick the right scent blog post"
+            />
+          </div>
+          <div class="blog-content">
+            <h3>How to Pick the Right Scent</h3>
+            <p>
+              Create a blog post subtitle that summarizes your post in a few
+              short, punchy sentences and entices your audience to continue
+              reading....
+            </p>
+            <a href="#" class="read-more">Read More</a>
+          </div>
+        </div>
+
+        <div class="blog-post">
+          <div class="blog-image">
+            <img
+              src="images/ways.avif"
+              alt="5 ways to take care of your candles blog post"
+            />
+          </div>
+          <div class="blog-content">
+            <h3>5 Ways to Take Care of Your Candles</h3>
+            <p>
+              Create a blog post subtitle that summarizes your post in a few
+              short, punchy sentences and entices your audience to continue
+              reading....
+            </p>
+            <a href="#" class="read-more">Read More</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+      <div class="footer-container">
+        <div class="footer-section">
+          <div class="footer-logo">
+            <span>FRAIS</span>
+          </div>
+          <div class="footer-social">
+            <a href="#" class="footer-social-link">
+              <i class="fab fa-facebook-f"></i>
+            </a>
+            <a href="#" class="footer-social-link">
+              <i class="fab fa-instagram"></i>
+            </a>
+            <a href="#" class="footer-social-link">
+              <i class="fab fa-pinterest-p"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-section">
+          <h4>SHOP</h4>
+          <ul>
+            <li><a href="#candles">CANDLES</a></li>
+            <li><a href="#soaps">SOAPS</a></li>
+            <li><a href="#sale">SALE</a></li>
+            <li><a href="#bundles">BUNDLES</a></li>
+            <li><a href="#gift-card">GIFT CARD</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-section">
+          <h4>HELP</h4>
+          <ul>
+            <li><a href="#terms">TERMS & CONDITIONS</a></li>
+            <li><a href="#privacy">PRIVACY POLICY</a></li>
+            <li><a href="#shipping">SHIPPING & RETURNS</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-section">
+          <h4>FRAIS</h4>
+          <ul>
+            <li><a href="#our-story">OUR STORY</a></li>
+            <li><a href="#contact-us">CONTACT US</a></li>
+            <li><a href="#faq">FAQ</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-section contact-section">
+          <h4>CONTACT US</h4>
+          <p class="contact-phone">123-456-7890</p>
+          <p class="contact-email">INFO@MYSITE.COM</p>
+          <div class="footer-social-icons">
+            <a href="#" class="footer-social-icon">
+              <i class="fab fa-facebook-f"></i>
+            </a>
+            <a href="#" class="footer-social-icon">
+              <i class="fab fa-instagram"></i>
+            </a>
+            <a href="#" class="footer-social-icon">
+              <i class="fab fa-pinterest-p"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>
+          © 2025 by Frais. Powered and secured by
+          <a href="#" class="omar-link">Omar Mohamed</a>
+        </p>
+      </div>
+    </footer>
+
+    <!-- Chat Widget -->
+    <div class="chat-widget" id="chatWidget" title="Chat with us">
+      <i class="fas fa-comment"></i>
+    </div>
+
+    <!-- Loading Overlay -->
+    <div class="loading-overlay" id="loadingOverlay">
+      <div class="loading-spinner"></div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
